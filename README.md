@@ -38,5 +38,3 @@ uv run chem-guard
 - `frontend/`: High-contrast lab dashboard using safe DOM APIs (no `innerHTML`).
 
 *Educational decision-support prototype grounded in NOAA CAMEO, OSHA, and GHS guidance — always confirm with official SDS and EHS officers.*
-# Chemical_Incompatibility_Guard
-# Chemical_Incompatibility_Guard
