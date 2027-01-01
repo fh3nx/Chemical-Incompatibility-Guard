@@ -116,6 +116,7 @@ function renderPresets() {
           onClick: () => {
             switchTab("guard");
             document.getElementById("chemicalInput").value = preset.chemical;
+            syncChemicalSelection(preset.chemical);
             document.getElementById("zoneSelect").value = preset.zone;
             highlightSelectedZone(preset.zone);
             runPlacementCheck();
@@ -218,11 +219,20 @@ function renderZones() {
 }
 
 function renderCatalog() {
-  const datalist = document.getElementById("chemicalSuggestions");
-  clear(datalist);
+  const chemicalSelect = document.getElementById("chemicalSelect");
+  const previousCas = chemicalSelect.value;
+  clear(chemicalSelect);
+  chemicalSelect.appendChild(el("option", { value: "" }, "Choose a verified catalog chemical..."));
   for (const c of state.chemicals) {
-    datalist.appendChild(el("option", { value: c.name }, `${c.cas_number} ${c.formula}`));
+    chemicalSelect.appendChild(
+      el(
+        "option",
+        { value: c.cas_number },
+        `${c.name} — ${c.cas_number}${c.formula ? ` — ${c.formula}` : ""}`
+      )
+    );
   }
+  syncChemicalSelection(document.getElementById("chemicalInput").value, previousCas);
 
   const query = (document.getElementById("catalogSearch").value || "").trim().toLowerCase();
   const tbody = document.getElementById("catalogBody");
@@ -258,6 +268,21 @@ function renderCatalog() {
       )
     );
   }
+}
+
+function syncChemicalSelection(query, preferredCas = "") {
+  const normalizedQuery = query.trim().toLowerCase();
+  const matchingChemical =
+    state.chemicals.find((chemical) => chemical.cas_number === preferredCas) ||
+    state.chemicals.find((chemical) =>
+      [
+        chemical.name,
+        chemical.cas_number,
+        chemical.formula,
+        ...chemical.aliases,
+      ].some((value) => value.trim().toLowerCase() === normalizedQuery)
+    );
+  document.getElementById("chemicalSelect").value = matchingChemical?.cas_number || "";
 }
 
 function renderRegisterCheckboxes() {
@@ -703,6 +728,13 @@ document.addEventListener("DOMContentLoaded", async () => {
   document.getElementById("placementForm").addEventListener("submit", (ev) => {
     ev.preventDefault();
     runPlacementCheck();
+  });
+  document.getElementById("chemicalSelect").addEventListener("change", (ev) => {
+    const chemical = state.chemicals.find((item) => item.cas_number === ev.target.value);
+    if (chemical) document.getElementById("chemicalInput").value = chemical.name;
+  });
+  document.getElementById("chemicalInput").addEventListener("input", () => {
+    document.getElementById("chemicalSelect").value = "";
   });
   document.getElementById("storeBtn").addEventListener("click", () => storeChemical());
   document.getElementById("zoneSelect").addEventListener("change", (ev) => highlightSelectedZone(ev.target.value));
