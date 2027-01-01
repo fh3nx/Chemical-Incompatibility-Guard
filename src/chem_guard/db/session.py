@@ -13,7 +13,7 @@ from __future__ import annotations
 
 from collections.abc import Generator
 
-from sqlalchemy import create_engine, event, select
+from sqlalchemy import create_engine, event, select, update
 from sqlalchemy.engine import Engine
 from sqlalchemy.orm import DeclarativeBase, Session, sessionmaker
 
@@ -84,5 +84,5 @@ def acquire_zone_write_lock(session: Session, zone_model: type[Base], zone_id: i
         # UPDATE on the target zone row inside the current transaction.
         # This avoids manual BEGIN statements colliding with SQLAlchemy autobegin.
         session.execute(
-            table.update().where(id_col == zone_id).values(id=id_col)
+            update(zone_model).where(id_col == zone_id).values(id=id_col)
         )

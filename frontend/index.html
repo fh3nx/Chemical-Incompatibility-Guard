@@ -48,16 +48,22 @@
           </div>
           <form id="placementForm" class="stack-md">
             <label class="field">
-              <span>Chemical (name, alias, formula, or CAS)</span>
+              <span>Choose a catalog chemical</span>
+              <select id="chemicalSelect">
+                <option value="">Choose a verified catalog chemical...</option>
+              </select>
+              <span class="field-hint">Selecting a chemical fills the field below. You can also enter a name, formula, alias, or CAS number manually.</span>
+            </label>
+
+            <label class="field">
+              <span>Chemical to check</span>
               <input
                 id="chemicalInput"
                 type="text"
-                list="chemicalSuggestions"
                 placeholder="e.g. Nitric Acid, H2SO4, bleach, 7697-37-2"
                 autocomplete="off"
                 required
               />
-              <datalist id="chemicalSuggestions"></datalist>
             </label>
 
             <label class="field">
