@@ -1,0 +1,299 @@
+{
+  "reactivity_groups": [
+    {
+      "code": "OXIDIZER",
+      "name": "Oxidizer",
+      "description": "Supplies oxygen or electron acceptors that accelerate combustion.",
+      "color_hex": "#f97316"
+    },
+    {
+      "code": "FLAMMABLE",
+      "name": "Flammable",
+      "description": "Low flash-point vapors or solids capable of easy ignition.",
+      "color_hex": "#ef4444"
+    },
+    {
+      "code": "ORGANIC_SOLVENT",
+      "name": "Organic Solvent",
+      "description": "Carbon-based solvent reactive with strong oxidizers.",
+      "color_hex": "#fb7185"
+    },
+    {
+      "code": "STRONG_ACID",
+      "name": "Strong Acid",
+      "description": "Highly corrosive proton donors releasing heat on neutralization.",
+      "color_hex": "#eab308"
+    },
+    {
+      "code": "ORGANIC_ACID",
+      "name": "Organic Acid",
+      "description": "Combustible carboxylic acids incompatible with oxidizers/bases.",
+      "color_hex": "#facc15"
+    },
+    {
+      "code": "STRONG_BASE",
+      "name": "Strong Base",
+      "description": "Highly corrosive alkalis reactive with acids and some metals.",
+      "color_hex": "#3b82f6"
+    },
+    {
+      "code": "AMINE_OR_AMMONIA",
+      "name": "Amine / Ammonia",
+      "description": "Nitrogen-based bases releasing toxic vapors with hypochlorites/acids.",
+      "color_hex": "#60a5fa"
+    },
+    {
+      "code": "HYPOCHLORITE",
+      "name": "Hypochlorite / Bleach",
+      "description": "Oxidizing chlorine donors liberating toxic gases with acids or ammonia.",
+      "color_hex": "#22d3ee"
+    },
+    {
+      "code": "WATER_REACTIVE",
+      "name": "Water-Reactive",
+      "description": "Reacts violently with water/moisture to release heat or flammable gas.",
+      "color_hex": "#a855f7"
+    },
+    {
+      "code": "AQUEOUS_SOLUTION",
+      "name": "Aqueous / Water",
+      "description": "Contains water; dangerous near water-reactive materials.",
+      "color_hex": "#0ea5e9"
+    },
+    {
+      "code": "CYANIDE",
+      "name": "Cyanide Salt",
+      "description": "Generates lethal hydrogen cyanide (HCN) gas on contact with acids.",
+      "color_hex": "#dc2626"
+    },
+    {
+      "code": "PEROXIDE_FORMER",
+      "name": "Peroxide Former",
+      "description": "Can form shock-sensitive organic peroxides over time/exposure.",
+      "color_hex": "#f43f5e"
+    },
+    {
+      "code": "DEHYDRATING_AGENT",
+      "name": "Strong Dehydrator",
+      "description": "Exothermically strips water from organics and aqueous solutions.",
+      "color_hex": "#d97706"
+    },
+    {
+      "code": "INERT_SALT",
+      "name": "Inert Salt",
+      "description": "Stable ionic salt with minimal reactivity under normal dry storage.",
+      "color_hex": "#10b981"
+    }
+  ],
+  "chemicals": [
+    {
+      "cas_number": "67-64-1",
+      "name": "Acetone",
+      "formula": "CH3COCH3",
+      "phase": "liquid",
+      "reactivity_groups": ["FLAMMABLE", "ORGANIC_SOLVENT"],
+      "required_cabinets": ["FLAMMABLE"],
+      "ghs_codes": ["H225", "H319", "H336"],
+      "aliases": ["dimethyl ketone", "2-propanone", "propanone"],
+      "notes": "Store grounded in flammable cabinet away from oxidizers."
+    },
+    {
+      "cas_number": "64-17-5",
+      "name": "Ethanol",
+      "formula": "C2H5OH",
+      "phase": "liquid",
+      "reactivity_groups": ["FLAMMABLE", "ORGANIC_SOLVENT"],
+      "required_cabinets": ["FLAMMABLE"],
+      "ghs_codes": ["H225", "H319"],
+      "aliases": ["ethyl alcohol", "alcohol"],
+      "notes": "Keep away from sparks, flames, and oxidizing acids."
+    },
+    {
+      "cas_number": "67-56-1",
+      "name": "Methanol",
+      "formula": "CH3OH",
+      "phase": "liquid",
+      "reactivity_groups": ["FLAMMABLE", "ORGANIC_SOLVENT"],
+      "required_cabinets": ["FLAMMABLE"],
+      "ghs_codes": ["H225", "H301", "H311", "H331", "H370"],
+      "aliases": ["methyl alcohol", "wood alcohol"],
+      "notes": "Flammable and acutely toxic solvent."
+    },
+    {
+      "cas_number": "60-29-7",
+      "name": "Diethyl Ether",
+      "formula": "(C2H5)2O",
+      "phase": "liquid",
+      "reactivity_groups": ["FLAMMABLE", "ORGANIC_SOLVENT", "PEROXIDE_FORMER"],
+      "required_cabinets": ["FLAMMABLE"],
+      "ghs_codes": ["H224", "H302", "H336"],
+      "aliases": ["ether", "ethoxyethane", "ethyl ether"],
+      "notes": "Extremely flammable; track peroxide test date."
+    },
+    {
+      "cas_number": "7647-01-0",
+      "name": "Hydrochloric Acid",
+      "formula": "HCl",
+      "phase": "liquid",
+      "reactivity_groups": ["STRONG_ACID", "AQUEOUS_SOLUTION"],
+      "required_cabinets": ["ACID"],
+      "ghs_codes": ["H290", "H314", "H335"],
+      "aliases": ["muriatic acid", "aqueous hcl"],
+      "notes": "Segregate from bases, cyanides, bleach, and nitric acid."
+    },
+    {
+      "cas_number": "7664-93-9",
+      "name": "Sulfuric Acid",
+      "formula": "H2SO4",
+      "phase": "liquid",
+      "reactivity_groups": ["STRONG_ACID", "DEHYDRATING_AGENT"],
+      "required_cabinets": ["ACID"],
+      "ghs_codes": ["H290", "H314"],
+      "aliases": ["sulphuric acid", "oil of vitriol", "battery acid"],
+      "notes": "Violently exothermic with bases and water dilution."
+    },
+    {
+      "cas_number": "7697-37-2",
+      "name": "Nitric Acid",
+      "formula": "HNO3",
+      "phase": "liquid",
+      "reactivity_groups": ["STRONG_ACID", "OXIDIZER"],
+      "required_cabinets": ["OXIDIZING_ACID"],
+      "ghs_codes": ["H272", "H290", "H314", "H331"],
+      "aliases": ["aqua fortis", "fuming nitric acid"],
+      "notes": "Dual-hazard chemical: STRONG_ACID AND OXIDIZER. Requires dedicated oxidizing-acid cabinet."
+    },
+    {
+      "cas_number": "64-19-7",
+      "name": "Acetic Acid (Glacial)",
+      "formula": "CH3COOH",
+      "phase": "liquid",
+      "reactivity_groups": ["ORGANIC_ACID", "FLAMMABLE"],
+      "required_cabinets": ["FLAMMABLE", "ACID"],
+      "ghs_codes": ["H226", "H314"],
+      "aliases": ["ethanoic acid", "glacial acetic acid", "acetic acid"],
+      "notes": "Combustible organic acid; keep away from nitric acid and oxidizers."
+    },
+    {
+      "cas_number": "1310-73-2",
+      "name": "Sodium Hydroxide",
+      "formula": "NaOH",
+      "phase": "solid",
+      "reactivity_groups": ["STRONG_BASE"],
+      "required_cabinets": ["BASE"],
+      "ghs_codes": ["H290", "H314"],
+      "aliases": ["caustic soda", "lye"],
+      "notes": "Keep isolated from acids and water-sensitive containers."
+    },
+    {
+      "cas_number": "1336-21-6",
+      "name": "Ammonia Solution",
+      "formula": "NH4OH",
+      "phase": "liquid",
+      "reactivity_groups": ["STRONG_BASE", "AMINE_OR_AMMONIA", "AQUEOUS_SOLUTION"],
+      "required_cabinets": ["BASE"],
+      "ghs_codes": ["H314", "H335", "H400"],
+      "aliases": ["ammonia", "ammonium hydroxide", "aqueous ammonia", "nh3"],
+      "notes": "NEVER store with bleach/hypochlorites (toxic chloramine gas)."
+    },
+    {
+      "cas_number": "7681-52-9",
+      "name": "Sodium Hypochlorite (Bleach)",
+      "formula": "NaClO",
+      "phase": "liquid",
+      "reactivity_groups": ["OXIDIZER", "HYPOCHLORITE", "AQUEOUS_SOLUTION"],
+      "required_cabinets": ["OXIDIZER"],
+      "ghs_codes": ["H314", "H400"],
+      "aliases": ["bleach", "chlorine bleach", "naclo", "liquid bleach"],
+      "notes": "Releases toxic Cl2 with acids and toxic chloramines with ammonia."
+    },
+    {
+      "cas_number": "7757-79-1",
+      "name": "Potassium Nitrate",
+      "formula": "KNO3",
+      "phase": "solid",
+      "reactivity_groups": ["OXIDIZER"],
+      "required_cabinets": ["OXIDIZER"],
+      "ghs_codes": ["H272"],
+      "aliases": ["saltpeter", "nitrate of potash"],
+      "notes": "Solid oxidizer; isolate from organics and flammables."
+    },
+    {
+      "cas_number": "7722-64-7",
+      "name": "Potassium Permanganate",
+      "formula": "KMnO4",
+      "phase": "solid",
+      "reactivity_groups": ["OXIDIZER"],
+      "required_cabinets": ["OXIDIZER"],
+      "ghs_codes": ["H272", "H302", "H314", "H410"],
+      "aliases": ["permanganate"],
+      "notes": "Strong inorganic oxidizer; reacts violently with glycerin/solvents."
+    },
+    {
+      "cas_number": "7722-84-1",
+      "name": "Hydrogen Peroxide",
+      "formula": "H2O2",
+      "phase": "liquid",
+      "reactivity_groups": ["OXIDIZER", "AQUEOUS_SOLUTION"],
+      "required_cabinets": ["OXIDIZER"],
+      "ghs_codes": ["H271", "H302", "H314"],
+      "aliases": ["peroxide", "h2o2 solution"],
+      "notes": "Keep vented and separated from organics, metals, and bleach."
+    },
+    {
+      "cas_number": "7440-23-5",
+      "name": "Sodium Metal",
+      "formula": "Na",
+      "phase": "solid",
+      "reactivity_groups": ["WATER_REACTIVE"],
+      "required_cabinets": ["WATER_REACTIVE"],
+      "ghs_codes": ["H260", "H314"],
+      "aliases": ["sodium", "metallic sodium"],
+      "notes": "Store under mineral oil in dry water-reactive cabinet."
+    },
+    {
+      "cas_number": "7440-09-7",
+      "name": "Potassium Metal",
+      "formula": "K",
+      "phase": "solid",
+      "reactivity_groups": ["WATER_REACTIVE"],
+      "required_cabinets": ["WATER_REACTIVE"],
+      "ghs_codes": ["H260", "H314"],
+      "aliases": ["potassium", "metallic potassium"],
+      "notes": "Extremely water-reactive alkali metal; store dry under inert oil."
+    },
+    {
+      "cas_number": "143-33-9",
+      "name": "Sodium Cyanide",
+      "formula": "NaCN",
+      "phase": "solid",
+      "reactivity_groups": ["CYANIDE"],
+      "required_cabinets": ["TOXIC"],
+      "ghs_codes": ["H300", "H310", "H330", "H410"],
+      "aliases": ["cyanide", "nacn"],
+      "notes": "Locked toxic cabinet only. Contact with ANY acid releases lethal HCN gas."
+    },
+    {
+      "cas_number": "7647-14-5",
+      "name": "Sodium Chloride",
+      "formula": "NaCl",
+      "phase": "solid",
+      "reactivity_groups": ["INERT_SALT"],
+      "required_cabinets": ["GENERAL"],
+      "ghs_codes": [],
+      "aliases": ["table salt", "saline salt", "nacl"],
+      "notes": "Stable control chemical for safe storage verification."
+    },
+    {
+      "cas_number": "7732-18-5",
+      "name": "Distilled Water",
+      "formula": "H2O",
+      "phase": "liquid",
+      "reactivity_groups": ["AQUEOUS_SOLUTION"],
+      "required_cabinets": ["GENERAL"],
+      "ghs_codes": [],
+      "aliases": ["water", "deionized water", "di water", "h2o"],
+      "notes": "Safe with inert salts; hazardous next to water-reactive metals."
+    }
+  ]
+}

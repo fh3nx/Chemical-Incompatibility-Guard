@@ -1,0 +1,110 @@
+{
+  "default_tenant": {
+    "slug": "tit-bhopal-lab",
+    "name": "TIT Bhopal - Central Chemistry Store"
+  },
+  "storage_zones": [
+    {
+      "code": "CAB-A-S1",
+      "name": "Flammable Safety Cabinet A - Shelf 1",
+      "room": "Chem Store 101",
+      "cabinet": "CAB-A",
+      "shelf": "S1",
+      "cabinet_type": "FLAMMABLE",
+      "capacity_items": 8
+    },
+    {
+      "code": "CAB-B-S1",
+      "name": "Corrosive Acid Cabinet B - Shelf 1",
+      "room": "Chem Store 101",
+      "cabinet": "CAB-B",
+      "shelf": "S1",
+      "cabinet_type": "ACID",
+      "capacity_items": 8
+    },
+    {
+      "code": "CAB-C-S1",
+      "name": "Corrosive Base Cabinet C - Shelf 1",
+      "room": "Chem Store 101",
+      "cabinet": "CAB-C",
+      "shelf": "S1",
+      "cabinet_type": "BASE",
+      "capacity_items": 8
+    },
+    {
+      "code": "CAB-D-S1",
+      "name": "Solid Oxidizer Cabinet D - Shelf 1",
+      "room": "Chem Store 101",
+      "cabinet": "CAB-D",
+      "shelf": "S1",
+      "cabinet_type": "OXIDIZER",
+      "capacity_items": 6
+    },
+    {
+      "code": "CAB-D-S2",
+      "name": "Liquid Oxidizer Cabinet D - Shelf 2 (Isolated Tray)",
+      "room": "Chem Store 101",
+      "cabinet": "CAB-D",
+      "shelf": "S2",
+      "cabinet_type": "OXIDIZER",
+      "capacity_items": 6
+    },
+    {
+      "code": "CAB-E-S1",
+      "name": "Oxidizing Acid Cabinet E - Shelf 1",
+      "room": "Chem Store 101",
+      "cabinet": "CAB-E",
+      "shelf": "S1",
+      "cabinet_type": "OXIDIZING_ACID",
+      "capacity_items": 4
+    },
+    {
+      "code": "CAB-F-S1",
+      "name": "General Dry Cabinet F - Shelf 1",
+      "room": "Chem Store 101",
+      "cabinet": "CAB-F",
+      "shelf": "S1",
+      "cabinet_type": "GENERAL",
+      "capacity_items": 10
+    },
+    {
+      "code": "CAB-F-S2",
+      "name": "General Dry Cabinet F - Shelf 2",
+      "room": "Chem Store 101",
+      "cabinet": "CAB-F",
+      "shelf": "S2",
+      "cabinet_type": "GENERAL",
+      "capacity_items": 10
+    },
+    {
+      "code": "CAB-G-S1",
+      "name": "Dry Water-Reactive Cabinet G - Shelf 1",
+      "room": "Chem Store 101",
+      "cabinet": "CAB-G",
+      "shelf": "S1",
+      "cabinet_type": "WATER_REACTIVE",
+      "capacity_items": 4
+    },
+    {
+      "code": "CAB-H-S1",
+      "name": "Locked Toxic Cabinet H - Shelf 1 (Separate Annex)",
+      "room": "Toxic Annex 102",
+      "cabinet": "CAB-H",
+      "shelf": "S1",
+      "cabinet_type": "TOXIC",
+      "capacity_items": 4
+    }
+  ],
+  "initial_inventory": [
+    { "zone_code": "CAB-A-S1", "cas_number": "67-64-1", "container_label": "BOT-ACE-01", "quantity": 2.5, "unit": "L", "concentration_pct": 99.5 },
+    { "zone_code": "CAB-A-S1", "cas_number": "64-17-5", "container_label": "BOT-ETH-02", "quantity": 2.5, "unit": "L", "concentration_pct": 95.0 },
+    { "zone_code": "CAB-B-S1", "cas_number": "7647-01-0", "container_label": "BOT-HCL-01", "quantity": 1.0, "unit": "L", "concentration_pct": 37.0 },
+    { "zone_code": "CAB-B-S1", "cas_number": "7664-93-9", "container_label": "BOT-H2SO4-01", "quantity": 1.0, "unit": "L", "concentration_pct": 98.0 },
+    { "zone_code": "CAB-C-S1", "cas_number": "1310-73-2", "container_label": "BOT-NAOH-01", "quantity": 500.0, "unit": "g", "concentration_pct": 99.0 },
+    { "zone_code": "CAB-C-S1", "cas_number": "1336-21-6", "container_label": "BOT-NH3-01", "quantity": 1.0, "unit": "L", "concentration_pct": 28.0 },
+    { "zone_code": "CAB-D-S1", "cas_number": "7757-79-1", "container_label": "BOT-KNO3-01", "quantity": 500.0, "unit": "g", "concentration_pct": 99.0 },
+    { "zone_code": "CAB-D-S1", "cas_number": "7722-64-7", "container_label": "BOT-KMNO4-01", "quantity": 250.0, "unit": "g", "concentration_pct": 99.0 },
+    { "zone_code": "CAB-F-S1", "cas_number": "7647-14-5", "container_label": "BOT-NACL-01", "quantity": 1000.0, "unit": "g", "concentration_pct": 99.5 },
+    { "zone_code": "CAB-F-S1", "cas_number": "7732-18-5", "container_label": "CAR-H2O-01", "quantity": 5.0, "unit": "L", "concentration_pct": 100.0 }
+  ]
+}

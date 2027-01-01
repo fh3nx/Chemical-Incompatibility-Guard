@@ -1,0 +1,238 @@
+{
+  "active_rule_version": "1.0.0",
+  "description": "Starter NOAA CAMEO / OSHA / GHS rule matrix with CAS-specific overrides.",
+  "group_rules": [
+    {
+      "group_a": "OXIDIZER",
+      "group_b": "FLAMMABLE",
+      "severity": "BLOCK",
+      "scope": "SAME_CABINET",
+      "hazard_summary": "Severe fire / explosion risk",
+      "reaction_detail": "Oxidizers supply oxygen directly to flammable fuels, accelerating ignition and causing explosive combustion even without ambient air.",
+      "mitigation": "Store in separate fire-rated FLAMMABLE and OXIDIZER cabinets.",
+      "citation": "NOAA CAMEO RG44/RG47 & OSHA Lab Storage Chart"
+    },
+    {
+      "group_a": "OXIDIZER",
+      "group_b": "ORGANIC_SOLVENT",
+      "severity": "BLOCK",
+      "scope": "SAME_CABINET",
+      "hazard_summary": "Vigorous oxidation / ignition risk",
+      "reaction_detail": "Organic solvents act as reducing fuels that can ignite or detonate when spilled near strong oxidizers.",
+      "mitigation": "Isolate oxidizers from organic solvents in separate cabinets with secondary containment.",
+      "citation": "NOAA CAMEO & GHS Section 7"
+    },
+    {
+      "group_a": "OXIDIZER",
+      "group_b": "ORGANIC_ACID",
+      "severity": "BLOCK",
+      "scope": "SAME_SHELF",
+      "hazard_summary": "Exothermic oxidation / fire hazard",
+      "reaction_detail": "Oxidizing acids and oxidizers react violently with combustible organic acids (such as glacial acetic acid).",
+      "mitigation": "Separate oxidizing agents from organic acids using dedicated compartments.",
+      "citation": "OSHA Laboratory Safety Guidance"
+    },
+    {
+      "group_a": "STRONG_ACID",
+      "group_b": "STRONG_BASE",
+      "severity": "BLOCK",
+      "scope": "SAME_CABINET",
+      "hazard_summary": "Violent exothermic neutralization",
+      "reaction_detail": "Mixing strong acids and strong bases generates intense heat, splattering, corrosive aerosols, and potential vessel rupture.",
+      "mitigation": "Keep acids in ACID cabinet and bases in separate BASE cabinet.",
+      "citation": "NOAA CAMEO & OSHA 29 CFR 1910.1450"
+    },
+    {
+      "group_a": "STRONG_ACID",
+      "group_b": "ORGANIC_ACID",
+      "severity": "CAUTION",
+      "scope": "SAME_SHELF",
+      "hazard_summary": "Segregate oxidizing/mineral acids from organic acids",
+      "reaction_detail": "Mineral acids and organic acids require compatible secondary containment and strict check against oxidizing acid pairing.",
+      "mitigation": "Place in separate secondary containment trays; keep oxidizing acids isolated.",
+      "citation": "Stanford / OSHA Chemical Segregation Guidelines"
+    },
+    {
+      "group_a": "HYPOCHLORITE",
+      "group_b": "AMINE_OR_AMMONIA",
+      "severity": "BLOCK",
+      "scope": "SAME_CABINET",
+      "hazard_summary": "Releases toxic chloramine gas",
+      "reaction_detail": "Hypochlorites react rapidly with ammonia or amines to emit toxic chloramine vapors that damage lungs and eyes.",
+      "mitigation": "Store bleach separately from ammonia and amine compounds in distinct cabinets.",
+      "citation": "NOAA CAMEO & CDC/NIOSH Chemical Safety"
+    },
+    {
+      "group_a": "HYPOCHLORITE",
+      "group_b": "STRONG_ACID",
+      "severity": "BLOCK",
+      "scope": "SAME_CABINET",
+      "hazard_summary": "Releases toxic chlorine gas (Cl2)",
+      "reaction_detail": "Acids protonate hypochlorite to liberate hazardous chlorine gas rapidly upon accidental spill or mixing.",
+      "mitigation": "Never store bleach inside an acid cabinet.",
+      "citation": "NOAA CAMEO & OSHA Hazard Bulletin"
+    },
+    {
+      "group_a": "HYPOCHLORITE",
+      "group_b": "ORGANIC_ACID",
+      "severity": "BLOCK",
+      "scope": "SAME_SHELF",
+      "hazard_summary": "Releases toxic chlorine gas (Cl2)",
+      "reaction_detail": "Even weak organic acids can lower pH enough to liberate chlorine gas from hypochlorite solutions.",
+      "mitigation": "Segregate bleach away from all acids.",
+      "citation": "NOAA CAMEO Reactivity Matrix"
+    },
+    {
+      "group_a": "WATER_REACTIVE",
+      "group_b": "AQUEOUS_SOLUTION",
+      "severity": "BLOCK",
+      "scope": "SAME_CABINET",
+      "hazard_summary": "Violent reaction — flammable H2 gas & heat",
+      "reaction_detail": "Water-reactive metals and hydrides react rapidly with water to release heat and explosive hydrogen gas.",
+      "mitigation": "Store exclusively inside dry WATER_REACTIVE cabinet away from aqueous solutions and sinks.",
+      "citation": "NOAA CAMEO RG21/RG105"
+    },
+    {
+      "group_a": "WATER_REACTIVE",
+      "group_b": "STRONG_ACID",
+      "severity": "BLOCK",
+      "scope": "SAME_CABINET",
+      "hazard_summary": "Explosive gas release & severe exotherm",
+      "reaction_detail": "Contact with aqueous strong acids causes violent ignition and hydrogen explosion.",
+      "mitigation": "Keep completely isolated in a dry moisture-free cabinet.",
+      "citation": "NOAA CAMEO & OSHA"
+    },
+    {
+      "group_a": "WATER_REACTIVE",
+      "group_b": "STRONG_BASE",
+      "severity": "BLOCK",
+      "scope": "SAME_CABINET",
+      "hazard_summary": "Violent heat / hydrogen gas hazard",
+      "reaction_detail": "Water-reactive substances can ignite violently on contact with alkaline moisture or hydroxides.",
+      "mitigation": "Store in dedicated dry cabinet with Class D extinguisher nearby.",
+      "citation": "NFPA 45 Laboratory Safety"
+    },
+    {
+      "group_a": "WATER_REACTIVE",
+      "group_b": "OXIDIZER",
+      "severity": "BLOCK",
+      "scope": "SAME_CABINET",
+      "hazard_summary": "Explosion / pyrophoric ignition risk",
+      "reaction_detail": "Water-reactive reductants combined with oxidizers create severe detonation potential.",
+      "mitigation": "Maintain complete cabinet separation.",
+      "citation": "NOAA CAMEO Reactivity Worksheet"
+    },
+    {
+      "group_a": "CYANIDE",
+      "group_b": "STRONG_ACID",
+      "severity": "BLOCK",
+      "scope": "SAME_ROOM",
+      "hazard_summary": "LETHAL hydrogen cyanide (HCN) gas",
+      "reaction_detail": "Any acid contacting cyanide salts liberates rapidly fatal hydrogen cyanide gas even in small spills.",
+      "mitigation": "Store cyanides in a locked, ventilated TOXIC cabinet strictly separated from all acids.",
+      "citation": "OSHA / EPA Acute Hazard Guidance"
+    },
+    {
+      "group_a": "CYANIDE",
+      "group_b": "ORGANIC_ACID",
+      "severity": "BLOCK",
+      "scope": "SAME_CABINET",
+      "hazard_summary": "Toxic hydrogen cyanide (HCN) release",
+      "reaction_detail": "Weak organic acids are still acidic enough to release dangerous HCN gas from cyanide salts.",
+      "mitigation": "Maintain locked cabinet separation from all acids.",
+      "citation": "OSHA Chemical Hygiene Plan"
+    },
+    {
+      "group_a": "CYANIDE",
+      "group_b": "HYPOCHLORITE",
+      "severity": "CAUTION",
+      "scope": "SAME_SHELF",
+      "hazard_summary": "Reactive oxidation — cyanogen chloride hazard",
+      "reaction_detail": "Uncontrolled reaction can release hazardous cyanogen chloride vapors if pH drops.",
+      "mitigation": "Segregate strictly in separate secondary containment trays.",
+      "citation": "NOAA CAMEO Reactivity Guide"
+    },
+    {
+      "group_a": "DEHYDRATING_AGENT",
+      "group_b": "ORGANIC_SOLVENT",
+      "severity": "BLOCK",
+      "scope": "SAME_SHELF",
+      "hazard_summary": "Exothermic charring / violent decomposition",
+      "reaction_detail": "Strong dehydrating acids (e.g., conc. H2SO4) react exothermically with organic solvents such as acetone.",
+      "mitigation": "Store separately in dedicated ACID and FLAMMABLE cabinets.",
+      "citation": "GHS SDS Section 10 / NOAA CAMEO"
+    },
+    {
+      "group_a": "DEHYDRATING_AGENT",
+      "group_b": "AQUEOUS_SOLUTION",
+      "severity": "CAUTION",
+      "scope": "SAME_SHELF",
+      "hazard_summary": "High heat of dilution if spilled together",
+      "reaction_detail": "Rapid mixing of strong dehydrators with water can boil and splatter corrosive acid.",
+      "mitigation": "Use separate acid-resistant secondary containment trays.",
+      "citation": "GHS SDS Section 7"
+    },
+    {
+      "group_a": "PEROXIDE_FORMER",
+      "group_b": "OXIDIZER",
+      "severity": "BLOCK",
+      "scope": "SAME_CABINET",
+      "hazard_summary": "Shock-sensitive peroxide explosion risk",
+      "reaction_detail": "Oxidizers accelerate formation of explosive organic peroxides.",
+      "mitigation": "Store peroxide-formers cool, dark, dated, and separate from oxidizers.",
+      "citation": "OSHA Peroxide-Forming Chemicals Guidance"
+    },
+    {
+      "group_a": "FLAMMABLE",
+      "group_b": "STRONG_ACID",
+      "severity": "BLOCK",
+      "scope": "SAME_CABINET",
+      "hazard_summary": "Corrosive vapor + ignition / fire hazard",
+      "reaction_detail": "Flammable solvents near strong acids risk exothermic reaction and compromised steel containment.",
+      "mitigation": "Store flammables in a grounded FLAMMABLE cabinet separate from acids.",
+      "citation": "NFPA 30 / OSHA Storage Segregation"
+    }
+  ],
+  "pair_overrides": [
+    {
+      "cas_a": "7697-37-2",
+      "cas_b": "7647-01-0",
+      "severity": "BLOCK",
+      "scope": "SAME_SHELF",
+      "hazard_summary": "Forms Aqua Regia — toxic Cl2 and NOCl gas",
+      "reaction_detail": "Specific CAS override: Nitric Acid + Hydrochloric Acid are both acids, so a naive acid-group check misses that they mix to form corrosive aqua regia emitting toxic chlorine and nitrosyl chloride fumes.",
+      "mitigation": "Store Nitric Acid in a dedicated OXIDIZING_ACID cabinet separate from HCl.",
+      "citation": "ACS / NOAA CAMEO Specific Pair Hazard"
+    },
+    {
+      "cas_a": "7681-52-9",
+      "cas_b": "1336-21-6",
+      "severity": "BLOCK",
+      "scope": "SAME_CABINET",
+      "hazard_summary": "Toxic chloramine gas (NH2Cl / NCl3)",
+      "reaction_detail": "Specific CAS override: Sodium Hypochlorite (Bleach) + Ammonia produces dangerous chloramines and hydrazine derivatives on spill or vapor contact.",
+      "mitigation": "Keep Bleach in OXIDIZER containment and Ammonia in BASE cabinet.",
+      "citation": "CDC / NOAA CAMEO Specific Pair Hazard"
+    },
+    {
+      "cas_a": "7681-52-9",
+      "cas_b": "7722-84-1",
+      "severity": "CAUTION",
+      "scope": "SAME_SHELF",
+      "hazard_summary": "Rapid oxygen gas evolution / foaming",
+      "reaction_detail": "Sodium Hypochlorite + Hydrogen Peroxide react exothermically to generate oxygen gas that can pressurize closed containers if cross-contaminated.",
+      "mitigation": "Keep bottles sealed in separate secondary trays.",
+      "citation": "NOAA CAMEO Specific Pair Hazard"
+    },
+    {
+      "cas_a": "7647-01-0",
+      "cas_b": "7664-93-9",
+      "severity": "ALLOW",
+      "scope": "SAME_SHELF",
+      "hazard_summary": "Sealed mineral acids safe in dedicated ACID cabinet",
+      "reaction_detail": "Explicit CAS exemption: closed containers of HCl and H2SO4 are routinely co-located on a dedicated corrosive acid shelf with acid-resistant spill trays (override prevents false CAUTION from general dehydrator/aqueous rule).",
+      "mitigation": "Maintain sealed caps and acid-resistant secondary containment.",
+      "citation": "OSHA University Lab Standard Practice"
+    }
+  ]
+}
