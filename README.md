@@ -39,3 +39,4 @@ uv run chem-guard
 
 *Educational decision-support prototype grounded in NOAA CAMEO, OSHA, and GHS guidance — always confirm with official SDS and EHS officers.*
 # Chemical_Incompatibility_Guard
+# Chemical_Incompatibility_Guard
